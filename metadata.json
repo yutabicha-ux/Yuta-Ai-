@@ -1,0 +1,6 @@
+{
+  "name": "Discord AI Builder",
+  "description": "منصة احترافية لتصميم وبناء وتنظيم سيرفرات Discord بالذكاء الاصطناعي مع معاينة فورية وربط Discord OAuth2 وبوت التنفيذ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
